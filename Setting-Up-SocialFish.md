@@ -35,5 +35,5 @@ _Read more about Python Package Installer(PIP): https://pip.pypa.io/en/stable/_
 
 ```sh
 $ cd SocialFish
-$ sudo python3 -m pip install -r requirements.txt
+# python3 -m pip install -r requirements.txt
 ```
