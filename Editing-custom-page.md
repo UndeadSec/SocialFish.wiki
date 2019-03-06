@@ -16,4 +16,6 @@
 ```
 Stylize it and send us a Pull Request :D
 
+Read before your PR: [Contributing to SocialFish](<https://github.com/UndeadSec/SocialFish/wiki/Contributing-to-SocialFish>)
+
 **Just replace the default custom page on SocialFish/templates/custom.html**
