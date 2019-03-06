@@ -11,4 +11,6 @@
 * Every page must be responsible.
 * Do not send us bank pages.
 
+### We do not accept illegal features.
+
 **SocialFish is a security tool designed for good purposes, keep it in mind when you send us your new features.**
