@@ -1,7 +1,7 @@
 Welcome to our cyber ocean sweet home.
 
 ## Getting Started
-* Setting Up SocialFish
+* [Setting Up SocialFish](<https://github.com/UndeadSec/SocialFish/wiki/Setting-Up-SocialFish>)
 * Using SocialFish 
 * Editing custom page
 
