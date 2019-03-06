@@ -16,18 +16,24 @@
 - smtplib
 - email
 
-### CLONE
+#### CLONE
 
 ```sh
 $ git clone https://github.com/UndeadSec/SocialFish.git
 ```
 
-### RUNNING
+#### SETUP PYTHON3 & PIP3
+
+```sh
+$ sudo apt-get install python3 python3-pip -y
+```
+_Read more about Python 3: https://www.python.org_
+
+_Read more about Python Package Installer(PIP): https://pip.pypa.io/en/stable/_
+
+#### SETUP PYTHON3 REQUIREMENTS
 
 ```sh
 $ cd SocialFish
-$ sudo apt-get install python3 python3-pip -y
-$ sudo pip3 install -r requirements.txt
-$ python3 SocialFish.py username password
+$ sudo python3 -m pip install -r requirements.txt
 ```
-Go to <YOURDOMAIN/IP>/neptune
