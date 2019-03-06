@@ -7,6 +7,7 @@ Welcome to our cyber ocean sweet home.
 
 ## Contributing
 * Contributing to SocialFish
+* Contributing to SocialFish Mobile
 * Reporting a Bug
 * Writing your custom pages
 * TODO
