@@ -39,3 +39,10 @@ _Read more about Python Package Installer(PIP): https://pip.pypa.io/en/stable/_
 $ cd SocialFish
 $ python3 -m pip install -r requirements.txt
 ```
+
+#### CHANGE APP SECRET KEY
+
+File: SocialFish/core/config.py
+```python
+APP_SECRET_KEY = '<CHANGE ME SF>'
+```
