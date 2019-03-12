@@ -1,6 +1,6 @@
 ##### PREREQUISITES
 
-- Python 3.x 
+- Python 3.6 or >
 - pip3
 
 ##### PYTHON 3 PREREQUISITES
