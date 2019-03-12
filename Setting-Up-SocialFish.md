@@ -15,6 +15,8 @@
 - python-nmap
 - smtplib
 - email
+- pylatex
+- qrcode
 
 #### CLONE
 
