@@ -27,7 +27,7 @@ $ git clone https://github.com/UndeadSec/SocialFish.git
 #### SETUP PYTHON3 & PIP3
 
 ```sh
-$ sudo apt-get install python3 python3-pip -y
+$ sudo apt-get install python3 python3-pip python3-dev -y
 ```
 _Read more about Python 3: https://www.python.org_
 
